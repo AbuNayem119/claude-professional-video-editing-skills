@@ -1,0 +1,40 @@
+# Media — never commit footage or exports
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.mp3
+*.wav
+*.flac
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.srt
+*.ass
+*.vtt
+footage/
+exports/
+renders/
+proxies/
+cache/
+
+# Secrets & local config
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+*token*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.prproj
+*.drp

@@ -1,0 +1,446 @@
+{
+  "name": "claude-professional-video-editing-skills",
+  "owner": {
+    "name": "Abu Nayem"
+  },
+  "metadata": {
+    "description": "62 Claude Agent Skills for professional video editing: Reels, TikTok, Shorts, YouTube, cinematic film, documentary, wedding, gaming, product ads, tutorials, color grading, captions, audio, thumbnails, drone, AI video editing and more — start-to-finish workflows with FFmpeg recipes and helper scripts for Premiere Pro, DaVinci Resolve and CapCut editors.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "video-editing-basics",
+      "source": "./skills/foundation/video-editing-basics",
+      "description": "Teach and apply core video editing fundamentals — timelines, cuts, transitions, pacing, footage organization, and export",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "script-and-storyboard",
+      "source": "./skills/foundation/script-and-storyboard",
+      "description": "Plan videos before shooting — hooks, beat sheets, two-column scripts, shot lists, and storyboards that make editing fast",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "hook-and-retention",
+      "source": "./skills/foundation/hook-and-retention",
+      "description": "Build hooks and retention — first-3-seconds openers, open loops, pattern interrupts, pacing audits, and drop-off fixes",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "color-grading",
+      "source": "./skills/foundation/color-grading",
+      "description": "Correct and grade video color — exposure, white balance, shot matching, Log conversion, LUTs, skin tones, and scopes",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "audio-and-sound-design",
+      "source": "./skills/foundation/audio-and-sound-design",
+      "description": "Record, clean, mix, and master video audio — dialogue clarity, noise reduction, music ducking, SFX, and loudness (LUFS)",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "captions-and-subtitles",
+      "source": "./skills/foundation/captions-and-subtitles",
+      "description": "Create accurate captions and subtitles — auto-caption cleanup, SRT/VTT timing, burned-in styles, translation, and accessibility",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "motion-graphics-and-titles",
+      "source": "./skills/foundation/motion-graphics-and-titles",
+      "description": "Design titles, lower thirds, logo animations, and motion graphics that clarify without distracting",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "thumbnail-and-title",
+      "source": "./skills/foundation/thumbnail-and-title",
+      "description": "Package videos for clicks — titles, thumbnails, CTR testing, and honest curiosity gaps",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-video-editing",
+      "source": "./skills/foundation/ai-video-editing",
+      "description": "Edit with AI tools responsibly — AI voiceover, auto-captions, background removal, AI B-roll, text-based editing, disclosure, and consent",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "copyright-and-music-licensing",
+      "source": "./skills/foundation/copyright-and-music-licensing",
+      "description": "Use music, stock, fonts, and clips legally — platform libraries, Content ID, licenses, fair use limits, and releases",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "reels-shorts-tiktok",
+      "source": "./skills/social-media/reels-shorts-tiktok",
+      "description": "Edit vertical short-form video for Instagram Reels, TikTok, and YouTube Shorts (9:16)",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "facebook-video",
+      "source": "./skills/social-media/facebook-video",
+      "description": "Edit video for Facebook — feed videos, Reels, Watch/long-form, live replays, and Page/group posts",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "ugc-and-review",
+      "source": "./skills/social-media/ugc-and-review",
+      "description": "Create and edit UGC-style ads and honest product reviews — unboxings, demos, testimonials, before/after, and creator ad deliverables for brands",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "meme-and-funny-edit",
+      "source": "./skills/social-media/meme-and-funny-edit",
+      "description": "Edit meme and funny videos — reaction edits, sound-effect comedy, zoom/punch-in gags, caption memes, and parody cuts for Reels, TikTok, Shorts, and Facebook",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "faceless-channel-video",
+      "source": "./skills/social-media/faceless-channel-video",
+      "description": "Produce faceless channel videos — narration over stock/AI visuals, listicles, facts, stories, and explainer shorts without appearing on camera",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "motivational-and-quote-video",
+      "source": "./skills/social-media/motivational-and-quote-video",
+      "description": "Edit motivational and quote videos — inspirational speeches, quote cards over cinematic footage, discipline/success edits, and affirmation loops for Reels, TikTok, Shorts, and…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "youtube-vlog",
+      "source": "./skills/youtube-longform/youtube-vlog",
+      "description": "\"Edit YouTube vlogs, travel and lifestyle videos, day-in-the-life and talking-to-camera long-form for retention: hook, jump cuts, B-roll, chapters, thumbnail. Use for 'edit my…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "podcast-and-interview",
+      "source": "./skills/youtube-longform/podcast-and-interview",
+      "description": "\"Edit video podcasts and interviews: multicam sync, remote recording cleanup, speaker cuts, chapters, audiogram and clip cutdowns. Use for 'edit my podcast', 'interview video',…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "gaming-video",
+      "source": "./skills/youtube-longform/gaming-video",
+      "description": "\"Edit gaming videos: gameplay, montages, funny moments, facecam lets-plays and esports clips with readable HUD and copyright-safe audio. Use for 'edit gameplay', 'gaming…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "live-stream-highlights",
+      "source": "./skills/youtube-longform/live-stream-highlights",
+      "description": "\"Turn livestream VODs into highlights, compilations and vertical clips: moment mining, chat context, donation/alert cleanup, retention pacing. Use for 'stream highlights', 'cut…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "reaction-and-commentary",
+      "source": "./skills/youtube-longform/reaction-and-commentary",
+      "description": "\"Edit reaction and commentary videos with transformative analysis, fair-use-aware clip use, picture-in-picture layout and retention pacing. Use for 'react to this video',…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "challenge-and-entertainment",
+      "source": "./skills/youtube-longform/challenge-and-entertainment",
+      "description": "\"Edit challenge and entertainment videos: format rules, stakes, timers, escalating rounds, safe production and retention pacing. Use for 'challenge video', 'last to leave', '24…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "cinematic-short-film",
+      "source": "./skills/film-story/cinematic-short-film",
+      "description": "Plan, shoot, and edit a cinematic short film or film-look narrative piece start to finish. Use for \"short film\", \"cinematic edit\", \"film look\", letterbox 2.39:1, slow…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "documentary",
+      "source": "./skills/film-story/documentary",
+      "description": "Plan, shoot, and edit a documentary, mini-doc, or interview-driven film start to finish. Use for \"documentary\", \"mini-doc\", structuring interview footage, B-roll over…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "music-video",
+      "source": "./skills/film-story/music-video",
+      "description": "Plan, shoot, and edit a music video synced to a song, start to finish. Use for \"music video\", performance video, lyric video, beat-synced cuts, artist promo clip, or visualizer…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "trailer-and-teaser",
+      "source": "./skills/film-story/trailer-and-teaser",
+      "description": "Cut a trailer, teaser, or promo that sells a film, series, game, event, or channel without spoiling it. Use for \"trailer\", \"teaser\", \"coming soon\", sizzle reel, or launch…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "animation-and-explainer",
+      "source": "./skills/film-story/animation-and-explainer",
+      "description": "Make an animated video or explainer from script to final export. Use for \"animated explainer\", whiteboard video, 2D cartoon, motion-graphics explainer, animated story, or…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "comedy-sketch",
+      "source": "./skills/film-story/comedy-sketch",
+      "description": "Write, shoot, and edit a comedy sketch, parody, or funny short scene. Use for \"comedy sketch\", \"funny video\", parody, character sketch, or joke-driven short where timing is…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "kids-and-family-content",
+      "source": "./skills/film-story/kids-and-family-content",
+      "description": "Plan, shoot, and edit safe, engaging kids and family videos start to finish. Use for \"kids video\", children's songs, nursery rhymes, family vlogs with children, educational…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "story-narration",
+      "source": "./skills/film-story/story-narration",
+      "description": "Produce a narrated story video or audio-story channel episode start to finish. Use for \"story narration\", audiobook-style YouTube videos, narrated folktales, horror/bedtime…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "product-ad-commercial",
+      "source": "./skills/business-marketing/product-ad-commercial",
+      "description": "Edit product ads, commercials, UGC-style ads, e-commerce product videos, and ad cutdowns. Use for \"product ad\", \"30s commercial\", \"Amazon/Shopify video\", \"hook and CTA\", or…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "corporate-and-company-profile",
+      "source": "./skills/business-marketing/corporate-and-company-profile",
+      "description": "Edit corporate videos, company profiles, brand films, CEO messages, recruitment and internal comms videos. Use for \"company profile video\", \"about us film\", \"corporate…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "real-estate-video",
+      "source": "./skills/business-marketing/real-estate-video",
+      "description": "Edit real estate listing videos, property tours, agent walkthroughs, and development promos. Use for \"house tour video\", \"listing video\", \"property walkthrough\", drone…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "restaurant-and-food-video",
+      "source": "./skills/business-marketing/restaurant-and-food-video",
+      "description": "Edit restaurant promos, food videos, recipe reels, menu showcases, and chef content. Use for \"restaurant promo\", \"food reel\", \"recipe video\", \"menu item video\", or sizzling…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fashion-and-beauty",
+      "source": "./skills/business-marketing/fashion-and-beauty",
+      "description": "Edit fashion lookbooks, outfit videos, makeup tutorials, skincare and beauty content, and haul/try-on videos. Use for \"fashion reel\", \"makeup tutorial\", \"outfit transition\",…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fitness-and-gym-video",
+      "source": "./skills/business-marketing/fitness-and-gym-video",
+      "description": "Edit workout videos, gym promos, exercise tutorials, transformation stories, and trainer content. Use for \"workout video\", \"gym promo\", \"exercise form tutorial\", \"follow-along…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "travel-video",
+      "source": "./skills/business-marketing/travel-video",
+      "description": "Edit travel vlogs, destination films, itinerary guides, hotel and tour promos, and travel reels. Use for \"travel video\", \"destination film\", \"trip vlog\", \"itinerary video\", or…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "tech-review-gadget",
+      "source": "./skills/business-marketing/tech-review-gadget",
+      "description": "Edit tech reviews, gadget unboxings, phone/camera/laptop reviews, comparisons, and buying guides. Use for \"phone review video\", \"unboxing\", \"vs comparison\", \"camera test\", or…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "automotive-video",
+      "source": "./skills/business-marketing/automotive-video",
+      "description": "Edit car reviews, dealership promos, walkaround tours, exhaust/engine sound videos, and automotive reels. Use for \"car review video\", \"dealership promo\", \"car walkaround\",…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "saas-and-app-demo",
+      "source": "./skills/business-marketing/saas-and-app-demo",
+      "description": "Edit SaaS product demos, app walkthroughs, feature launch videos, onboarding and explainer videos with screen capture. Use for \"app demo video\", \"SaaS explainer\", \"feature…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "agriculture-and-farming-video",
+      "source": "./skills/business-marketing/agriculture-and-farming-video",
+      "description": "Edit farming videos, crop and livestock content, farm tours, agri-business promos, and rural documentary-style edits. Use for \"farming video\", \"crop harvest video\", \"farm…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "diy-craft-and-home-video",
+      "source": "./skills/business-marketing/diy-craft-and-home-video",
+      "description": "Edit DIY projects, crafts, woodworking, home renovation, upcycling, and how-to build videos. Use for \"DIY project video\", \"craft tutorial\", \"woodworking build\", \"room…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "wedding-video",
+      "source": "./skills/event-personal/wedding-video",
+      "description": "Edit wedding films — highlight films, teasers, ceremony and speech edits, and full-day wedding videos",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "birthday-and-family-event",
+      "source": "./skills/event-personal/birthday-and-family-event",
+      "description": "Edit birthday and family-event videos — kids' and milestone birthdays, anniversaries, baby showers, reunions, and home celebrations",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "concert-and-stage-performance",
+      "source": "./skills/event-personal/concert-and-stage-performance",
+      "description": "Edit concert and stage-performance videos — live music, dance, theatre, and recitals, from single songs to full sets and aftermovies",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "sports-highlights",
+      "source": "./skills/event-personal/sports-highlights",
+      "description": "Edit sports highlight videos — match highlights, player reels, team season films, and training clips with replays and slow motion",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "religious-and-community-program",
+      "source": "./skills/event-personal/religious-and-community-program",
+      "description": "Edit religious and community-program videos — sermons, prayers, festivals, charity and community events, and cultural programs",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "graduation-and-achievement",
+      "source": "./skills/event-personal/graduation-and-achievement",
+      "description": "Edit graduation and achievement videos — commencement ceremonies, award nights, and milestone celebration films",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "memorial-and-tribute",
+      "source": "./skills/event-personal/memorial-and-tribute",
+      "description": "Edit memorial and tribute videos with sensitivity — funeral and remembrance films, photo-and-video life tributes, and anniversary-of-passing memorials",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "tutorial-and-online-course",
+      "source": "./skills/education-professional/tutorial-and-online-course",
+      "description": "Edit tutorials, how-to videos, online course lessons, software walkthroughs, and screen recordings so viewers can follow along and succeed. Use for \"edit my tutorial\", coding…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "news-and-journalism",
+      "source": "./skills/education-professional/news-and-journalism",
+      "description": "Edit news packages, field reports, interviews, press conferences, and breaking-news updates with verification, source attribution, and non-misleading cuts. Use for \"edit this…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "presentation-and-webinar",
+      "source": "./skills/education-professional/presentation-and-webinar",
+      "description": "Edit presentations, webinars, conference talks, lectures, and slide-based recordings into clear, chaptered, accessible videos. Use for \"edit my webinar\", talk recordings,…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "science-and-history-explainer",
+      "source": "./skills/education-professional/science-and-history-explainer",
+      "description": "Edit science and history explainer videos — how things work, why events happened — with sourced claims, clear diagrams, and honest fact-versus-theory framing. Use for \"edit my…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "finance-and-business-explainer",
+      "source": "./skills/education-professional/finance-and-business-explainer",
+      "description": "Edit finance and business explainer videos — markets, investing concepts, company breakdowns, personal-finance education — with sourced charts, disclosures, and no hype. Use…",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "drone-video",
+      "source": "./skills/specialist-advanced/drone-video",
+      "description": "Plan, shoot, and edit drone and aerial videos: safety and legal checks, ND filters, movement design, reveal/orbit/tracking shots, speed ramps, and stabilization",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "video-restoration-and-upscale",
+      "source": "./skills/specialist-advanced/video-restoration-and-upscale",
+      "description": "Restore and upscale old, damaged, or low-resolution video: VHS/tape capture, deinterlacing, denoising, AI upscaling, color correction, and audio cleanup with honest limits",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "localization-and-dubbing",
+      "source": "./skills/specialist-advanced/localization-and-dubbing",
+      "description": "Localize videos for other languages and cultures: subtitle translation and timing, dubbing and voice-over, on-screen text replacement, and cultural adaptation",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "green-screen-and-vfx",
+      "source": "./skills/specialist-advanced/green-screen-and-vfx",
+      "description": "Shoot and composite green-screen and simple VFX: lighting, spill control, keying order, background plates, tracking, masks, and clean composites",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "multicam-editing",
+      "source": "./skills/specialist-advanced/multicam-editing",
+      "description": "Edit multicam recordings: syncing cameras and audio by timecode, clap, or waveform, live angle switching, and cutting interviews, podcasts, concerts, and events",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "timelapse-and-hyperlapse",
+      "source": "./skills/specialist-advanced/timelapse-and-hyperlapse",
+      "description": "Shoot and edit timelapses and hyperlapses: interval math, exposure and flicker control, deflicker, stabilization, and speed design",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "asmr-video",
+      "source": "./skills/specialist-advanced/asmr-video",
+      "description": "Create ASMR videos: binaural and close-mic technique, quiet-room recording, trigger design and pacing, gentle editing, and loudness for headphone listening",
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "client-delivery-and-freelancing",
+      "source": "./skills/specialist-advanced/client-delivery-and-freelancing",
+      "description": "Run freelance video editing work professionally: briefs, quotes, contracts, revision rounds, delivery specs, file naming, payment terms, and portfolio rights",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
